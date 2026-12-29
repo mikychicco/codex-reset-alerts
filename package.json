@@ -1,0 +1,37 @@
+{
+  "name": "codex-reset-alerts",
+  "version": "1.0.0",
+  "description": "Self-hosted Telegram and ntfy alerts for announced Codex usage resets.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikychicco/codex-reset-alerts.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "tsx examples/replay.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json",
+    "build": "wrangler deploy --dry-run --config wrangler.example.toml --outdir dist",
+    "check": "prettier --check . && npm run typecheck && npm test && npm run build",
+    "setup": "node scripts/setup.mjs",
+    "dev": "wrangler dev --config wrangler.toml --test-scheduled",
+    "deploy": "wrangler deploy --config wrangler.toml --secrets-file .secrets.json",
+    "format": "prettier --write .",
+    "telegram-id": "tsx scripts/check.ts telegram-id",
+    "test-push": "tsx scripts/check.ts test-push"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/node": "^24.19.5",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

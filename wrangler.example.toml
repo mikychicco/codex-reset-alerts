@@ -1,0 +1,24 @@
+# The setup command creates a local wrangler.toml with its own Worker name.
+name = "codex-reset-alerts"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+minify = true
+
+[triggers]
+crons = ["* * * * *"]
+
+# Wrangler provisions a new namespace when the binding has no ID.
+[[kv_namespaces]]
+binding = "RADAR_KV"
+
+[vars]
+NTFY_SERVER = "https://ntfy.sh"
+TIME_ZONE = "UTC"
+QUIET_START = "00:00"
+QUIET_END = "08:00"
+HEARTBEAT_AT = "09:00"
+PAUSED = "false"
+SHORT_FUSE_HOURS = "4"
+VAGUE_LEAD_HOURS = "4"
+POLL_INTERVAL_MIN = "1"

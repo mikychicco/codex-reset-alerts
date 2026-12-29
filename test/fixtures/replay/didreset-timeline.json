@@ -1,0 +1,698 @@
+{
+  "source": "https://didreset.com/codex",
+  "events": [
+    {
+      "id": "2131602423676641488",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-12-12T04:09:55.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2128395632465576043",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-12-03T07:47:17.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2127647342405054646",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-12-02T04:46:02.000Z",
+      "summary": "Global reset tomorrow around 4pm PST."
+    },
+    {
+      "id": "2127987172976529572",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-12-02T04:44:12.000Z",
+      "summary": "Tomorrow we reset again by EOD."
+    },
+    {
+      "id": "2125853628250599730",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-11-26T07:26:16.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2125784147889393806",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-11-26T02:50:10.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2125299248782778588",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-11-24T18:43:21.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2120999993079451919",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-11-12T21:59:39.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2117035794678546764",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-11-01T23:27:20.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2116692529970311254",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-11-01T00:43:20.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2114588174249071102",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-26T07:00:00.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2114237083652882932",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-25T06:06:16.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2113492502355562875",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-23T17:00:00.000Z",
+      "summary": "Reset tomorrow before 10am PST."
+    },
+    {
+      "id": "2113162277688070445",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-10-22T17:10:01.000Z",
+      "summary": "It is reset day today."
+    },
+    {
+      "id": "2113162413008884099",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-22T17:00:00.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2112432076767289678",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-20T06:33:48.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2111492738025959922",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-17T20:41:01.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2111492673890824348",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-17T16:20:57.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2110595554036400151",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-15T06:13:01.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2109873287853707513",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-13T05:06:06.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2109812360596865224",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-10-13T01:03:59.000Z",
+      "summary": "Global reset by EOD PST."
+    },
+    {
+      "id": "2109812216212099456",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-10-13T01:03:25.000Z",
+      "summary": "Another reset soon?"
+    },
+    {
+      "id": "2109132167112782291",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-11T04:01:09.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2109045392684032299",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-10-10T22:16:20.000Z",
+      "summary": "Global reset by EOD."
+    },
+    {
+      "id": "2109045220411351517",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-10-10T22:15:39.000Z",
+      "summary": "Another reset soon?"
+    },
+    {
+      "id": "2108040921044639779",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-10-08T03:44:55.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2107913674593644711",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-10-07T19:19:17.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2107676072871600470",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-07T03:35:09.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2106131810921136451",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-10-02T21:18:48.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2105843926221660585",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-10-02T02:14:51.000Z",
+      "summary": "Global reset tomorrow 10am PST."
+    },
+    {
+      "id": "2104992080095564111",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-09-29T17:00:00.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2104823812042940713",
+      "kind": "boost",
+      "scope": "global",
+      "announcedAt": "2026-09-29T06:41:17.000Z",
+      "summary": "Usage boost."
+    },
+    {
+      "id": "2103963215885701493",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-09-26T21:41:35.000Z",
+      "summary": "Another reset soon?"
+    },
+    {
+      "id": "2103911959544610829",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-09-26T18:17:54.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2103637477760311522",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-09-26T00:07:13.000Z",
+      "summary": "Another reset soon?"
+    },
+    {
+      "id": "2102463847714247142",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-09-22T18:23:37.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2102254445082116335",
+      "kind": "tease",
+      "scope": "global",
+      "announcedAt": "2026-09-22T04:31:32.000Z",
+      "summary": "Another reset soon?"
+    },
+    {
+      "id": "2098685367058612394",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-09-12T08:09:17.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2098612714704891959",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-09-12T03:20:36.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2097752790177370535",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-09-09T18:23:34.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2097174560412246215",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-09-08T04:05:53.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2097043464538264003",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-09-08T01:34:00.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2096717905614524491",
+      "kind": "boost",
+      "scope": "global",
+      "announcedAt": "2026-09-06T21:51:18.000Z",
+      "summary": "Usage boost."
+    },
+    {
+      "id": "2096035437299237298",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-09-05T00:39:25.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2095979536043401428",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-09-04T20:57:17.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2095651088502591861",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-09-03T23:12:09.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2094252447271366730",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-31T02:34:27.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2094251180121854309",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-31T02:29:25.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2093801758665715784",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-29T20:43:34.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2093014447833116908",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-27T16:35:05.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2092311059197808936",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-25T14:15:00.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2091688655828246890",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-24T00:46:51.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2090964822422949999",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-08-22T00:50:36.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2090947196107764189",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-08-21T23:40:34.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2090766694897619318",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-08-21T11:43:19.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2087706104814023111",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-13T01:01:37.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2086972802457063486",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-11T00:27:44.842Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2086188036493344823",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-08T20:29:22.056Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2083395449814229287",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-08-01T03:32:37.508Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2082317452755751098",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-29T04:09:02.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2081940052154933696",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-28T03:09:23.666Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2081096447718723984",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-25T19:17:12.695Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2079609157934886975",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-21T16:47:15.000Z",
+      "summary": "Usage reset landing within the hour."
+    },
+    {
+      "id": "2078320950488297917",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-18T03:28:22.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2077607697487188198",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-16T04:14:09.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2077114635308986427",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-14T19:34:54.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2076735790567338203",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-07-13T18:29:31.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2076418567143408112",
+      "kind": "banked",
+      "scope": "global",
+      "announcedAt": "2026-07-12T21:28:59.000Z",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2075820987833274448",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-11T05:54:25.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2075641131002700120",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-10T17:59:43.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2075330198887940337",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-07-09T21:24:11.000Z",
+      "summary": "Full reset within the next hour."
+    },
+    {
+      "id": "2071740419030053227",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-06-29T23:39:41.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2071381664853319742",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-06-28T23:54:07.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2070653282440405046",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-06-26T23:39:48.000Z",
+      "summary": "Global reset arriving in the next few hours."
+    },
+    {
+      "id": "2067399435009622521",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-06-18T00:10:10.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2062329981548802523",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-06-04T00:25:58.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2061106703446450392",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-05-31T15:25:06.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2058280452851638313",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-05-23T20:14:35.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2055707616605835333",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-05-16T17:51:03.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2048997818673537399",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-04-28T05:28:43.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2046367145588916687",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-04-20T23:15:21.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2044943514832871564",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-04-17T00:58:21.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2042299371602264319",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-04-09T17:51:28.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2041655710346572085",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-04-07T23:13:48.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2039248564967424483",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-04-01T07:48:39.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2037346989244096581",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-03-27T01:52:28.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2031605592352313567",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-03-11T05:38:13.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2031216405266481489",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-03-10T03:51:43.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2030474136024400173",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-03-08T02:42:13.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2029308599835738218",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-03-04T21:30:47.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2028649088594436225",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2026-03-03T01:50:07.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2004100061933064395",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-12-25T08:01:03.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2002137269134819610",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-12-19T22:01:37.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2001114683047317723",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-12-17T02:18:14.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1995988609896513743",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-12-02T22:49:02.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1992370994028388670",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-11-22T23:13:56.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1986863197803192782",
+      "kind": "boost",
+      "scope": "global",
+      "announcedAt": "2025-11-07T18:27:55.000Z",
+      "summary": "Usage boost."
+    },
+    {
+      "id": "1986166501435711936",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-11-05T20:19:29.000Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1968163721034994139",
+      "kind": "reset",
+      "scope": "global",
+      "announcedAt": "2025-09-17T04:02:52.000Z",
+      "summary": "Reset complete."
+    }
+  ]
+}

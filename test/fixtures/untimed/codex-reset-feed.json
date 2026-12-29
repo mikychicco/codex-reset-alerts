@@ -1,0 +1,26 @@
+{
+  "source": "https://codex-reset.com/",
+  "tweets": [
+    {
+      "id": "2137714741552595054",
+      "text": "We will reset again tomorrow",
+      "kind": "signal",
+      "tibo_lane": "reset_related"
+    }
+  ],
+  "events": [
+    {
+      "id": "2137714741552595054",
+      "group": "reset",
+      "summary": "We will reset again tomorrow",
+      "announcement_state": "hinted",
+      "announced_at": "2026-12-29T00:58:05.000Z"
+    }
+  ],
+  "signal": {
+    "tweet_id": "2137714741552595054",
+    "summary": "We will reset again tomorrow",
+    "kind": "signal",
+    "url": "https://x.com/thsottiaux/status/2137714741552595054"
+  }
+}

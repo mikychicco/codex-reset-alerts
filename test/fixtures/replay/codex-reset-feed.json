@@ -1,0 +1,675 @@
+{
+  "source": "https://codex-reset.com/",
+  "tweets": [
+    {
+      "id": "2136996318010884315",
+      "tibo_lane": "reset_related",
+      "text": "Service update."
+    },
+    {
+      "id": "2136995950824673692",
+      "tibo_lane": "reset_related",
+      "text": "Tomorrow another reset lands by 4pm PST."
+    },
+    {
+      "id": "2136995636528726368",
+      "tibo_lane": "reset_related",
+      "text": "Service update."
+    },
+    {
+      "id": "2136995607223169235",
+      "tibo_lane": "reset_related",
+      "text": "Service update."
+    },
+    {
+      "id": "2136995593327456383",
+      "tibo_lane": "reset_related",
+      "text": "Service update."
+    },
+    {
+      "id": "2136713824992731588",
+      "tibo_lane": "reset_related",
+      "text": "How about a reset every day?"
+    },
+    {
+      "id": "2136595292728484104",
+      "tibo_lane": "reset_related",
+      "text": "Another reset tomorrow by 4pm PST."
+    },
+    {
+      "id": "2136547424890200433",
+      "tibo_lane": "reset_related",
+      "text": "Reset today before 1pm PST."
+    },
+    {
+      "id": "2135894450614550969",
+      "tibo_lane": "reset_related",
+      "text": "Service update."
+    },
+    {
+      "id": "2134450744753549321",
+      "tibo_lane": "reset_related",
+      "text": "Service update."
+    },
+    {
+      "id": "2134413765903069224",
+      "tibo_lane": "reset_related",
+      "text": "Back to 100%."
+    },
+    {
+      "id": "2134162240869916889",
+      "tibo_lane": "reset_related",
+      "text": "Reset tomorrow by 4pm PST."
+    }
+  ],
+  "radar_context": [],
+  "events": [
+    {
+      "id": "2136995950824673692",
+      "group": "reset",
+      "announced_at": "2026-12-28T00:02:32.000Z",
+      "announcement_state": "announced",
+      "summary": "Tomorrow another reset lands by 4pm PST."
+    },
+    {
+      "id": "2136595292728484104",
+      "group": "reset",
+      "announced_at": "2026-12-26T22:33:59.000Z",
+      "announcement_state": "announced",
+      "summary": "Another reset tomorrow by 4pm PST."
+    },
+    {
+      "id": "2136713824992731588",
+      "group": "reset",
+      "announced_at": "2026-12-26T06:40:48.000Z",
+      "announcement_state": "none",
+      "summary": "How about a reset every day?"
+    },
+    {
+      "id": "2136547424890200433",
+      "group": "reset",
+      "announced_at": "2026-12-25T22:49:12.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset today before 1pm PST."
+    },
+    {
+      "id": "2134413765903069224",
+      "group": "reset",
+      "announced_at": "2026-12-19T22:21:11.000Z",
+      "announcement_state": "none",
+      "summary": "Back to 100%."
+    },
+    {
+      "id": "2134162240869916889",
+      "group": "reset",
+      "announced_at": "2026-12-19T21:56:02.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset tomorrow by 4pm PST."
+    },
+    {
+      "id": "2131494304573215049",
+      "group": "reset",
+      "announced_at": "2026-12-12T04:00:02.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2127987172976529572",
+      "group": "reset",
+      "announced_at": "2026-12-03T07:27:55.000Z",
+      "announcement_state": "announced",
+      "summary": "Tomorrow we reset again by EOD."
+    },
+    {
+      "id": "2127647342405054646",
+      "group": "reset",
+      "announced_at": "2026-12-02T04:46:02.000Z",
+      "announcement_state": "announced",
+      "summary": "Global reset tomorrow around 4pm PST."
+    },
+    {
+      "id": "2125853628250599730",
+      "group": "credits",
+      "announced_at": "2026-11-26T07:26:16.000Z",
+      "announcement_state": "none",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2125832350203148130",
+      "group": "credits",
+      "announced_at": "2026-11-26T06:01:43.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2125784147889393806",
+      "group": "credits",
+      "announced_at": "2026-11-26T02:50:10.000Z",
+      "announcement_state": "none",
+      "banked_state": "announced",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2125299248782778588",
+      "group": "credits",
+      "announced_at": "2026-11-24T18:43:21.000Z",
+      "announcement_state": "none",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2121007235465577607",
+      "group": "credits",
+      "announced_at": "2026-11-12T22:28:26.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2120999993079451919",
+      "group": "credits",
+      "announced_at": "2026-11-12T21:59:39.000Z",
+      "announcement_state": "none",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2117022101404096435",
+      "group": "credits",
+      "announced_at": "2026-11-01T22:32:56.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2116621096580065504",
+      "group": "credits",
+      "announced_at": "2026-10-31T19:59:29.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2115273253711409208",
+      "group": "reset",
+      "announced_at": "2026-10-28T06:35:38.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset lands by midnight PST."
+    },
+    {
+      "id": "2114588174249071102",
+      "group": "reset",
+      "announced_at": "2026-10-26T06:08:46.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2114200291319124163",
+      "group": "reset",
+      "announced_at": "2026-10-25T06:10:01.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2113492502355562875",
+      "group": "reset",
+      "announced_at": "2026-10-23T17:40:51.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset tomorrow before 10am PST."
+    },
+    {
+      "id": "2113162277688070445",
+      "group": "reset",
+      "announced_at": "2026-10-22T17:10:01.000Z",
+      "announcement_state": "announced",
+      "summary": "It is reset day today."
+    },
+    {
+      "id": "2112432076767289678",
+      "group": "reset",
+      "announced_at": "2026-10-20T06:33:48.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2111492738025959922",
+      "group": "reset",
+      "announced_at": "2026-10-17T20:41:01.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2110595554036400151",
+      "group": "reset",
+      "announced_at": "2026-10-15T06:13:01.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2109812360596865224",
+      "group": "reset",
+      "announced_at": "2026-10-13T05:03:51.000Z",
+      "announcement_state": "announced",
+      "summary": "Global reset by EOD PST."
+    },
+    {
+      "id": "2109132167112782291",
+      "group": "reset",
+      "announced_at": "2026-10-11T04:01:09.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2107975486798164736",
+      "group": "credits",
+      "announced_at": "2026-10-07T23:24:55.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2107913674593644711",
+      "group": "credits",
+      "announced_at": "2026-10-07T19:19:17.000Z",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2107676072871600470",
+      "group": "reset",
+      "announced_at": "2026-10-07T03:35:09.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2106131810921136451",
+      "group": "reset",
+      "announced_at": "2026-10-02T21:18:48.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2105008012525769969",
+      "group": "credits",
+      "announced_at": "2026-09-29T18:53:14.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2103911959544610829",
+      "group": "reset",
+      "announced_at": "2026-09-26T18:17:54.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2102463847714247142",
+      "group": "credits",
+      "announced_at": "2026-09-22T18:23:37.000Z",
+      "banked_state": "arriving",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2098685367058612394",
+      "group": "reset",
+      "announced_at": "2026-09-12T08:09:17.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2097752790177370535",
+      "group": "credits",
+      "announced_at": "2026-09-09T18:23:34.000Z",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2097043464538264003",
+      "group": "reset",
+      "announced_at": "2026-09-08T01:34:00.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2096035437299237298",
+      "group": "credits",
+      "announced_at": "2026-09-05T00:39:25.000Z",
+      "banked_state": "arriving",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2095979536043401428",
+      "group": "credits",
+      "announced_at": "2026-09-04T20:57:17.000Z",
+      "banked_state": "arriving",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2095651088502591861",
+      "group": "credits",
+      "announced_at": "2026-09-03T23:12:09.000Z",
+      "banked_state": "announced",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2094252447271366730",
+      "group": "reset",
+      "announced_at": "2026-08-31T02:34:27.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2093801758665715784",
+      "group": "reset",
+      "announced_at": "2026-08-29T20:43:34.878Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2093014447833116908",
+      "group": "reset",
+      "announced_at": "2026-08-27T16:35:05.348Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2092311059197808936",
+      "group": "reset",
+      "announced_at": "2026-08-25T14:15:00.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2091688655828246890",
+      "group": "reset",
+      "announced_at": "2026-08-24T00:46:51.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2090964822422949999",
+      "group": "credits",
+      "announced_at": "2026-08-22T00:50:36.000Z",
+      "banked_state": "available",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2090947196107764189",
+      "group": "credits",
+      "announced_at": "2026-08-21T23:40:34.000Z",
+      "banked_state": "arriving",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2090766694897619318",
+      "group": "credits",
+      "announced_at": "2026-08-21T11:43:19.000Z",
+      "banked_state": "announced",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2087706104814023111",
+      "group": "reset",
+      "announced_at": "2026-08-13T01:01:37.000Z",
+      "announcement_state": "announced",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2086972802457063486",
+      "group": "reset",
+      "announced_at": "2026-08-11T00:27:44.842Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2086188036493344823",
+      "group": "reset",
+      "announced_at": "2026-08-08T20:29:22.056Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2083395449814229287",
+      "group": "reset",
+      "announced_at": "2026-08-01T03:32:37.508Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2082317452755751098",
+      "group": "reset",
+      "announced_at": "2026-07-29T04:09:02.981Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2081940052154933696",
+      "group": "reset",
+      "announced_at": "2026-07-28T03:09:23.666Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2081096447718723984",
+      "group": "reset",
+      "announced_at": "2026-07-25T19:17:12.695Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2079609157934886975",
+      "group": "reset",
+      "announced_at": "2026-07-21T16:47:15Z",
+      "summary": "Usage reset landing within the hour."
+    },
+    {
+      "id": "2078320950488297917",
+      "group": "reset",
+      "announced_at": "2026-07-18T03:28:22Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2077607697487188198",
+      "group": "reset",
+      "announced_at": "2026-07-16T04:14:09Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2077114635308986427",
+      "group": "reset",
+      "announced_at": "2026-07-14T19:34:54Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2076735790567338203",
+      "group": "credits",
+      "announced_at": "2026-07-13T18:29:31Z",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2076418567143408112",
+      "group": "credits",
+      "announced_at": "2026-07-12T21:28:59Z",
+      "banked_state": "unknown",
+      "summary": "Banked reset available."
+    },
+    {
+      "id": "2075820987833274448",
+      "group": "reset",
+      "announced_at": "2026-07-11T05:54:25Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2075641131002700120",
+      "group": "reset",
+      "announced_at": "2026-07-10T17:59:43Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2075330198887940337",
+      "group": "reset",
+      "announced_at": "2026-07-09T21:24:11Z",
+      "summary": "Full reset within the next hour."
+    },
+    {
+      "id": "2071740419030053227",
+      "group": "reset",
+      "announced_at": "2026-06-29T23:39:41Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2071381664853319742",
+      "group": "reset",
+      "announced_at": "2026-06-28T23:54:07Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2070653282440405046",
+      "group": "reset",
+      "announced_at": "2026-06-26T23:39:48Z",
+      "summary": "Global reset arriving in the next few hours."
+    },
+    {
+      "id": "2067399435009622521",
+      "group": "reset",
+      "announced_at": "2026-06-18T00:10:10Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2062329981548802523",
+      "group": "reset",
+      "announced_at": "2026-06-04T00:25:58Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2061106703446450392",
+      "group": "reset",
+      "announced_at": "2026-05-31T15:25:06Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2058280452851638313",
+      "group": "reset",
+      "announced_at": "2026-05-23T20:14:35Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2055707616605835333",
+      "group": "reset",
+      "announced_at": "2026-05-16T17:51:03Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2048997818673537399",
+      "group": "reset",
+      "announced_at": "2026-04-28T05:28:43Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2046367145588916687",
+      "group": "reset",
+      "announced_at": "2026-04-20T23:15:21Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2044943514832871564",
+      "group": "reset",
+      "announced_at": "2026-04-17T00:58:21Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2042299371602264319",
+      "group": "reset",
+      "announced_at": "2026-04-09T17:51:28Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2041655710346572085",
+      "group": "reset",
+      "announced_at": "2026-04-07T23:13:48Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2039248564967424483",
+      "group": "reset",
+      "announced_at": "2026-04-01T07:48:39Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2037346989244096581",
+      "group": "reset",
+      "announced_at": "2026-03-27T01:52:28Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2031605592352313567",
+      "group": "reset",
+      "announced_at": "2026-03-11T05:38:13Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2031216405266481489",
+      "group": "reset",
+      "announced_at": "2026-03-10T03:51:43Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2030474136024400173",
+      "group": "reset",
+      "announced_at": "2026-03-08T02:42:13Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2029308599835738218",
+      "group": "reset",
+      "announced_at": "2026-03-04T21:30:47Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2028649088594436225",
+      "group": "reset",
+      "announced_at": "2026-03-03T01:50:07Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2004100061933064395",
+      "group": "reset",
+      "announced_at": "2025-12-25T08:01:03Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2002137269134819610",
+      "group": "reset",
+      "announced_at": "2025-12-19T22:01:37Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "2001114683047317723",
+      "group": "reset",
+      "announced_at": "2025-12-17T02:18:14Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1995988609896513743",
+      "group": "reset",
+      "announced_at": "2025-12-02T22:49:02Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1992370994028388670",
+      "group": "reset",
+      "announced_at": "2025-11-22T23:13:56Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1986863197803192782",
+      "group": "boost",
+      "announced_at": "2025-11-07T18:27:55Z",
+      "summary": "Usage boost."
+    },
+    {
+      "id": "1986166501435711936",
+      "group": "reset",
+      "announced_at": "2025-11-05T20:19:29Z",
+      "summary": "Reset complete."
+    },
+    {
+      "id": "1968163721034994139",
+      "group": "reset",
+      "announced_at": "2025-09-17T04:02:52Z",
+      "summary": "Reset complete."
+    }
+  ]
+}

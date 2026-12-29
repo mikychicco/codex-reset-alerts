@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="name desc">
+  <title id="name">Example alert for a reset announced by 4 pm Pacific</title>
+  <desc id="desc">The reminder arrives at 17:05 in Rome. The estimated window opens at 21:00, four hours before the announced target of 01:00 the following day. The account may reset sooner or later.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.6">
+      <stop stop-color="#121e29"/><stop offset="1" stop-color="#101823"/>
+    </linearGradient>
+    <pattern id="ticks" width="29" height="14" patternUnits="userSpaceOnUse" x="56" y="188">
+      <path d="M.5 0v9" stroke="#698093"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M-1 1l2-2M0 9L9 0M8 10l2-2" stroke="#63dcc5" opacity=".58" stroke-width="2"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #f0f5fa }
+      .meta { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 17px; letter-spacing: 1.8px; fill: #aabbcc }
+      .label { font-size: 21px; fill: #aebfce }
+      .clock { font-size: 32px; font-weight: 600; font-variant-numeric: tabular-nums }
+      .accent { fill: #81efd4 }
+    </style>
+  </defs>
+  <rect width="1040" height="340" rx="22" fill="url(#background)"/>
+  <g transform="translate(57 49)" fill="none" stroke="#81efd4" stroke-width="2.3" stroke-linecap="round">
+    <circle cx="12" r="13"/>
+    <path d="M12-8V0l5 3"/>
+  </g>
+  <text x="100" y="55" class="meta accent" font-weight="600">RESET SOON</text>
+  <text x="984" y="55" text-anchor="end" class="meta">19 DEC  ·  ROME / CET</text>
+
+  <text x="54" y="137" font-size="64" letter-spacing="-2" font-weight="650">3h 55m</text>
+  <text x="298" y="130" font-size="28" fill="#c6d6e5">until the estimated window opens</text>
+
+  <rect x="56" y="188" width="928" height="14" fill="url(#ticks)"/>
+  <path d="M56 178v19m116-14v14m116-14v14m116-14v14m116-19v19m116-14v14m116-14v14m116-14v14m116-19v19" stroke="#aabbcc" stroke-width="2"/>
+  <rect x="520" y="201" width="464" height="20" fill="#1e4747"/>
+  <rect x="520" y="201" width="464" height="20" fill="url(#hatch)"/>
+  <path d="M56 211H520" stroke="#81efd4" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="56" cy="211" r="16" fill="#274941"/>
+  <circle cx="56" cy="211" r="7" fill="#81efd4"/>
+  <path d="M520 197v28" stroke="#81efd4" stroke-width="4"/>
+  <path d="M984 197v28" stroke="#e4eef6" stroke-width="3"/>
+
+  <text x="54" y="267" class="clock accent">17:05</text>
+  <text x="55" y="297" class="label">Reminder</text>
+  <g text-anchor="middle">
+    <text x="520" y="267" class="clock">21:00</text>
+    <text x="520" y="297" class="label">Estimated start</text>
+  </g>
+  <g text-anchor="end">
+    <text x="984" y="267" class="clock">01:00</text>
+    <text x="984" y="297" class="label">Target · Sunday</text>
+  </g>
+</svg>
